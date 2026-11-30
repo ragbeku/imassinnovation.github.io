@@ -1,0 +1,97 @@
+{
+  "source": "asset(1).zip supplied by user",
+  "generated": "2026-11-30",
+  "local_images": {
+    "biodiversity sustainability.png": {
+      "file": "biodiversity-sustainability.webp",
+      "width": 1600,
+      "height": 900
+    },
+    "black star square.jpg": {
+      "file": "black-star-square.webp",
+      "width": 515,
+      "height": 388
+    },
+    "Canopy_walkway_at_Kakum_National_Park_2025 - Copy.jpg": {
+      "file": "kakum-canopy-forest.webp",
+      "width": 2133,
+      "height": 1600
+    },
+    "Cape_Coast_Castle,_Ghana - Copy.jpg": {
+      "file": "cape-coast-castle.webp",
+      "width": 2133,
+      "height": 1600
+    },
+    "Classroom_in_Ghana.jpg": {
+      "file": "ghana-classroom.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    "homepage image.jpg": {
+      "file": "ghana-research-meeting.webp",
+      "width": 2143,
+      "height": 1600
+    },
+    "kakum national park.jpg": {
+      "file": "kakum-canopy-visitor.webp",
+      "width": 480,
+      "height": 640
+    },
+    "kakum-canopy-walkway-bridges.jpg": {
+      "file": "kakum-canopy-walkway.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    "kyabobo national park.jpg": {
+      "file": "kyabobo-national-park.webp",
+      "width": 2143,
+      "height": 1600
+    },
+    "mole national park tamale ghana.webp": {
+      "file": "mole-national-park.webp",
+      "width": 800,
+      "height": 512
+    },
+    "Quadcopter_Drone_in_flight.jpg": {
+      "file": "quadcopter-drone.webp",
+      "width": 2200,
+      "height": 1238
+    },
+    "school tree planting image.jpg": {
+      "file": "school-tree-planting.webp",
+      "width": 2200,
+      "height": 1322
+    },
+    "school_green.jpeg_24b7668f_2K.jpg": {
+      "file": "school-greening.webp",
+      "width": 2200,
+      "height": 1464
+    },
+    "tourism image.jpg": {
+      "file": "ghana-outdoor-experience.webp",
+      "width": 2143,
+      "height": 1600
+    },
+    "wli waterfall volta.jpg": {
+      "file": "wli-waterfalls.webp",
+      "width": 792,
+      "height": 500
+    },
+    "Livelihoods and conservation.jpg": {
+      "file": "environmental-livelihoods-conservation.webp",
+      "width": 1231,
+      "height": 822
+    },
+    "Climate related studies.png": {
+      "file": "environmental-climate-studies.webp",
+      "width": 1774,
+      "height": 887
+    }
+  },
+  "snake_project_images_preserved": [
+    "images/antivenom-treatment.jpg",
+    "images/snake-cobra.jpg",
+    "images/snakebite-community.jpg",
+    "images/snakebite-research.jpg"
+  ]
+}
